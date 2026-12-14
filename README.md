@@ -22,8 +22,8 @@ My next step is **AI Engineering**: LLMs, AI-powered applications, and agentic w
 - React.js, Next.js, React Native, Expo, Astro
 - TypeScript, JavaScript
 - Tailwind CSS, CSS Modules, Shadcn UI
-- Redux Toolkit, Zustand, TanStack Query
-- React Router, Vite
+- Redux Toolkit, Zustand, TanStack libraries (Query and more)
+- React Router, Vite, Zod
 
 **Backend & Database**
 - Node.js, NestJS
@@ -31,9 +31,9 @@ My next step is **AI Engineering**: LLMs, AI-powered applications, and agentic w
 - Authentication patterns
 
 **Testing & Tools**
-- Jest, React Testing Library, Cypress
+- Jest, Vitest, React Testing Library, Cypress
 - Git, GitHub, Docker
-- VS Code
+- VS Code, oxlint
 
 **Next Up: AI Engineering**
 - Large Language Models (LLMs)
