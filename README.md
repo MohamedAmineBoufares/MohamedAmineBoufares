@@ -1,25 +1,25 @@
 # Hi, I'm Mohamed Amine Boufares 👋
 
-### Frontend Engineer | React • Next.js • React Native | TypeScript
+### Full-Stack Engineer | React • Next.js • React Native • NestJS | TypeScript
 
-I'm a Software Engineer with 4+ years of professional experience building modern, scalable, and maintainable web applications.
+I'm a Software Engineer with 4+ years of professional experience building modern, scalable, and maintainable applications across the stack: web, mobile, and backend.
 
-My primary focus is frontend development, with a strong interest in crafting intuitive user experiences, building reusable architectures, and writing clean, reliable code.
+I build user-facing products end to end, from polished React, Next.js, and React Native interfaces to the NestJS services and databases behind them, with a focus on clean architecture, reusable code, and reliable delivery.
 
-I'm also exploring **AI Engineering**, particularly LLMs, AI-powered applications, and agentic workflows.
+My next step is **AI Engineering**: LLMs, AI-powered applications, and agentic workflows.
 
 ### 🚀 What I Do
 
 - 💻 Build modern web applications using **React, Next.js, and TypeScript**.
 - 📱 Develop cross-platform mobile applications with **React Native and Expo**.
+- 🔧 Build backend services and APIs with **Node.js and NestJS**, including data modeling with ORMs, PostgreSQL, and authentication patterns.
 - 🏗️ Focus on clean architecture, reusable components, and maintainable code.
-- ⚡ Work with modern frontend tooling, state management, and data-fetching solutions.
-- 🤖 Explore AI Engineering, LLMs, and AI-assisted software development.
+- 🤖 Moving into **AI Engineering**: LLMs, AI-powered applications, and AI-assisted software development.
 
 ### 🛠️ Tech Stack
 
-**Frontend**
-- React.js, Next.js, React Native, Expo
+**Frontend & Mobile**
+- React.js, Next.js, React Native, Expo, Astro
 - TypeScript, JavaScript
 - Tailwind CSS, CSS Modules, Shadcn UI
 - Redux Toolkit, Zustand, TanStack Query
@@ -27,15 +27,15 @@ I'm also exploring **AI Engineering**, particularly LLMs, AI-powered application
 
 **Backend & Database**
 - Node.js, NestJS
-- PostgreSQL
+- PostgreSQL, ORMs
+- Authentication patterns
 
 **Testing & Tools**
 - Jest, React Testing Library, Cypress
 - Git, GitHub, Docker
 - VS Code
 
-**Currently Exploring**
-- AI Engineering
+**Next Up: AI Engineering**
 - Large Language Models (LLMs)
 - AI Agents & Agentic Workflows
 - Python & AI-powered applications
@@ -43,14 +43,14 @@ I'm also exploring **AI Engineering**, particularly LLMs, AI-powered application
 ### 📊 GitHub Statistics
 
 <p align="center">
-  <img
-    src="https://github-stats-extended.vercel.app/api?username=MohamedAmineBoufares&show_icons=true&theme=transparent&hide_border=true"
-    height="165"
-  />
-  <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=MohamedAmineBoufares&layout=compact&theme=transparent&hide_border=true"
-    height="165"
-  />
+<img
+src="https://github-stats-extended.vercel.app/api?username=MohamedAmineBoufares&show_icons=true&theme=transparent&hide_border=true"
+height="165"
+/>
+<img
+src="https://github-stats-extended.vercel.app/api/top-langs/?username=MohamedAmineBoufares&layout=compact&theme=transparent&hide_border=true"
+height="165"
+/>
 </p>
 
 ---
@@ -58,4 +58,3 @@ I'm also exploring **AI Engineering**, particularly LLMs, AI-powered application
 ### 🤝 Let's Connect
 
 I'm always interested in connecting with fellow developers, exploring new technologies, and exchanging ideas.
-
