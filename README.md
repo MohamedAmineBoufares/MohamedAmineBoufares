@@ -8,15 +8,15 @@ I build user-facing products end to end, from polished React, Next.js, and React
 
 My next step is **AI Engineering**: LLMs, AI-powered applications, and agentic workflows.
 
-### 🚀 What I Do
+### What I Do
 
-- 💻 Build modern web applications using **React, Next.js, and TypeScript**.
-- 📱 Develop cross-platform mobile applications with **React Native and Expo**.
-- 🔧 Build backend services and APIs with **Node.js and NestJS**, including data modeling with ORMs, PostgreSQL, and authentication patterns.
-- 🏗️ Focus on clean architecture, reusable components, and maintainable code.
-- 🤖 Moving into **AI Engineering**: LLMs, AI-powered applications, and AI-assisted software development.
+- Build modern web applications using **React, Next.js, and TypeScript**.
+- Develop cross-platform mobile applications with **React Native and Expo**.
+- Build backend services and APIs with **Node.js and NestJS**, including data modeling with ORMs, PostgreSQL, and authentication patterns.
+- Focus on clean architecture, reusable components, and maintainable code.
+- Moving into **AI Engineering**: LLMs, AI-powered applications, and AI-assisted software development.
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 **Frontend & Mobile**
 - React.js, Next.js, React Native, Expo, Astro
@@ -40,7 +40,7 @@ My next step is **AI Engineering**: LLMs, AI-powered applications, and agentic w
 - AI Agents & Agentic Workflows
 - Python & AI-powered applications
 
-### 📊 GitHub Statistics
+### GitHub Statistics
 
 <p align="center">
 <img
@@ -55,6 +55,6 @@ height="165"
 
 ---
 
-### 🤝 Let's Connect
+### Let's Connect
 
 I'm always interested in connecting with fellow developers, exploring new technologies, and exchanging ideas.
